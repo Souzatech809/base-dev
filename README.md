@@ -2,42 +2,54 @@
 
 **Da ideia ao sistema real.**
 
-BASE DEV e uma ferramenta interna para equipes pequenas estruturarem projetos de software antes de comecar a programar. A proposta e transformar uma conversa inicial em uma pipeline estrategica com visao de produto, analise critica, planejamento e estrutura final pronta para desenvolvimento.
+BASE DEV e uma pipeline estrategica para equipes pequenas transformarem ideias em sistemas prontos para desenvolvimento. A ferramenta guia o projeto por etapas de pensamento de produto, validacao critica, planejamento e geracao de estrutura final.
 
-## Visao Geral
+## Proposito
 
-O sistema funciona como uma metodologia guiada de criacao de sistemas:
+Antes de programar, a equipe precisa entender o problema, validar a ideia e organizar a execucao. O BASE DEV existe para transformar uma conversa inicial em um plano claro, compartilhado e acionavel.
 
-1. Ideia Inicial
-2. Visionario
-3. Critico
-4. Estrategista
-5. Estrutura Final
-6. Desenvolvimento
+Fluxo principal:
 
-Cada etapa ajuda a equipe a amadurecer a ideia, validar riscos, organizar prioridades e gerar um documento final do projeto.
+```text
+IDEIA
+-> EXPANSAO DA VISAO
+-> VALIDACAO CRITICA
+-> PLANEJAMENTO
+-> ESTRUTURA FINAL
+-> DESENVOLVIMENTO
+```
 
 ## Funcionalidades
 
-- Login simples por perfil usando `localStorage`
-- Perfis de trabalho: Visionario, Critico e Estrategista
+- Login simples por perfil com `localStorage`
+- Perfis internos: Visionario, Critico e Estrategista
 - Pipeline visual com progresso por etapa
-- Registro da ideia inicial do projeto
+- Registro rapido da ideia inicial
 - Expansao criativa da visao do produto
-- Analise critica com riscos, alertas e checklist
-- Planejamento estrategico com roadmap, stack e tarefas
-- Estrutura final gerada automaticamente
-- Copia e exportacao do briefing final
+- Checklist e alertas de validacao critica
+- Planejamento estrategico com MVP, stack, roadmap e tarefas
+- Separacao de tarefas em Fazer Agora, Fazer Depois e Futuro
+- Geracao automatica da estrutura final do projeto
+- Copia, exportacao e geracao de documento em texto
 - Persistencia local dos dados no navegador
 - Interface responsiva em tema escuro
 
-## Usuarios de Teste
+## Perfis de Teste
 
 | Perfil | Usuario | Senha |
 | --- | --- | --- |
 | Visionario | `teste1` | `123456` |
 | Critico | `teste2` | `123456` |
 | Estrategista | `teste3` | `123456` |
+
+## Etapas da Pipeline
+
+1. **Ideia Inicial**: define nome, problema, tipo do sistema, usuario e objetivo.
+2. **Visionario**: amplia possibilidades, diferenciais, futuro e monetizacao.
+3. **Critico**: valida riscos, complexidade, escopo e experiencia do usuario.
+4. **Estrategista**: organiza MVP, modulos, stack, roadmap e tarefas.
+5. **Estrutura Final**: consolida tudo em um documento pronto para desenvolvimento.
+6. **Desenvolvimento**: orienta os primeiros passos tecnicos.
 
 ## Tecnologias
 
@@ -46,32 +58,24 @@ Cada etapa ajuda a equipe a amadurecer a ideia, validar riscos, organizar priori
 - JavaScript puro
 - localStorage
 
-Nao ha dependencias externas, backend ou framework nesta primeira versao.
+Esta primeira versao nao usa backend, banco de dados, framework ou dependencias externas.
 
 ## Como Executar
 
-Abra o arquivo:
+Abra o arquivo abaixo diretamente no navegador:
 
 ```text
 templates/index.html
 ```
 
-Como o projeto esta em HTML, CSS e JavaScript puro, ele pode ser aberto diretamente no navegador.
+## Repositorio
 
-## Objetivo do Produto
-
-O BASE DEV foi pensado para ser usado antes da programacao comecar. Ele ajuda a equipe a sair de:
+Remote esperado:
 
 ```text
-temos uma ideia
-```
-
-para:
-
-```text
-temos um plano claro para desenvolver
+https://github.com/Souzatech809/base-dev.git
 ```
 
 ## Status
 
-Primeira versao funcional da plataforma BASE DEV.
+Primeira versao funcional e padronizada como **BASE DEV**.

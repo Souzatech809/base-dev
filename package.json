@@ -1,0 +1,53 @@
+{
+  "name": "base-dev",
+  "version": "1.0.0",
+  "description": "BASE DEV - aplicativo desktop para planejamento estrategico de sistemas.",
+  "main": "electron/main.js",
+  "private": true,
+  "author": "BASE DEV",
+  "license": "MIT",
+  "scripts": {
+    "desktop": "set ELECTRON_RUN_AS_NODE=&& electron .",
+    "build:desktop": "set ELECTRON_RUN_AS_NODE=&& set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.basedev.app",
+    "productName": "BASE DEV",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "templates/**/*",
+      "package.json"
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BASE DEV"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}

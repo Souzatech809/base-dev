@@ -65,8 +65,54 @@ Esta primeira versao nao usa backend, banco de dados, framework ou dependencias 
 Abra o arquivo abaixo diretamente no navegador:
 
 ```text
+index.html
+```
+
+Tambem funciona abrindo diretamente:
+
+```text
 templates/index.html
 ```
+
+## Versao Web Para Compartilhar
+
+O projeto esta pronto para hospedagem estatica. Depois de enviar para o GitHub e ativar o GitHub Pages, o link publico esperado sera:
+
+```text
+https://souzatech809.github.io/base-dev/
+```
+
+Esse link pode ser enviado para qualquer pessoa abrir no navegador, sem instalar nada e sem usar localhost.
+
+Como publicar pelo GitHub Pages:
+
+1. Envie este projeto para o repositorio `Souzatech809/base-dev`.
+2. No GitHub, abra `Settings` -> `Pages`.
+3. Em `Build and deployment`, selecione `GitHub Actions`.
+4. Faca um push para `main` ou `master`.
+5. Aguarde a Action `Deploy static site to GitHub Pages` terminar.
+
+O app continua funcionando offline depois que a pagina carregar no navegador enquanto os arquivos estiverem em cache, e os dados ficam salvos no navegador da propria pessoa via `localStorage`.
+
+Para abrir como aplicativo desktop no Windows:
+
+```bash
+npm install
+npm run desktop
+```
+
+Para gerar os executaveis do Windows:
+
+```bash
+npm run build:desktop
+```
+
+Os arquivos finais ficam na pasta `dist/`:
+
+- `BASE DEV Setup 1.0.0.exe`: instalador do Windows.
+- `BASE DEV 1.0.0.exe`: versao portatil, abre direto sem instalacao.
+
+Depois de gerados, esses arquivos podem ser enviados para outra pessoa por pendrive, Google Drive, WhatsApp, email ou qualquer outro meio. O app funciona offline e os dados continuam salvos localmente no computador pelo `localStorage` do Electron.
 
 ## Repositorio
 
